@@ -17,4 +17,6 @@ storage/
 virtualization/images/*.qcow2
 virtualization/images/*.iso
 !virtualization/images/.gitkeep
+virtualization/disks/*.qcow2
+virtualization/disks/*.pid
 node_modules/
