@@ -1,0 +1,37 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: nodvex
+      POSTGRES_USER: nodvex
+      POSTGRES_PASSWORD: nodvex
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nodvex -d nodvex"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  server:
+    build:
+      context: ../..
+      dockerfile: deployment/docker/Dockerfile.server
+    environment:
+      NODVEX_DATABASE_URL: postgresql+psycopg://nodvex:nodvex@postgres:5432/nodvex
+      NODVEX_JWT_SECRET: replace-this-secret
+      NODVEX_STORAGE_ROOT: /app/storage
+      NODVEX_VM_ROOT: /app/virtualization
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    volumes:
+      - nodvex_storage:/app/storage
+      - nodvex_vm:/app/virtualization
+
+volumes:
+  postgres_data:
+  nodvex_storage:
+  nodvex_vm:
