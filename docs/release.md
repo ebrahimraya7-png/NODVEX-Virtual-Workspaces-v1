@@ -19,7 +19,8 @@ for virtual workspace execution.
 1. Create a repository named `NODVEX`.
 2. Add it as the `origin` remote.
 3. Push `main` and the `v0.1.0` tag.
-4. Create a GitHub Release from `v0.1.0`.
-5. Upload `dist/nodvex-0.1.0-linux.tar.gz` and its SHA-256 checksum.
+4. Push the `v0.1.0` tag to trigger `.github/workflows/release.yml`.
+5. Confirm the workflow creates the GitHub Release and uploads the package
+   and SHA-256 checksum.
 6. Publish release notes from `CHANGELOG.md`.
 

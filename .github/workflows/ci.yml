@@ -13,7 +13,24 @@ jobs:
         with:
           python-version: "3.14"
       - run: pip install -e ".[dev]"
-      - run: pytest
+      - run: npm install --prefix /tmp/nodvex-node ws
+      - name: Run unit and live integration tests
+        env:
+          NODVEX_DATABASE_URL: sqlite:///./ci_nodvex.db
+          NODVEX_JWT_SECRET: ci-test-secret
+          NODVEX_STORAGE_ROOT: ./ci_storage
+          NODVEX_INTEGRATION_URL: http://127.0.0.1:8000
+          NODE_PATH: /tmp/nodvex-node/node_modules
+        run: |
+          python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 \
+            > /tmp/nodvex-ci.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            curl -fsS http://127.0.0.1:8000/health && break
+            sleep 1
+          done
+          pytest -q
 
   desktop:
     runs-on: ubuntu-latest

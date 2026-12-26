@@ -14,6 +14,7 @@ cmake-build-*/
 *.user
 *.log
 storage/
+ci_storage/
 virtualization/images/*.qcow2
 virtualization/images/*.iso
 !virtualization/images/.gitkeep
