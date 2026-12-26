@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="تنزيل عميل NODVEX Desktop وإصدار Linux 0.1.0 وحزمة التحقق.">
+  <title>تنزيل NODVEX — عميل سطح المكتب والإصدار الأول</title>
+  <link rel="stylesheet" href="./assets/styles.css"><script src="./assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark">N</span><span>NODVEX</span></a>
+    <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav"><a href="./">الرئيسية</a><a class="active" href="./download.html">التنزيل</a><a href="./docs.html">التوثيق</a><a href="./about.html">عن المشروع</a><a href="https://github.com/NODVEX/NODVEX" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+    <a class="button button-small button-ghost" href="#release">الإصدار الحالي</a>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <span class="eyebrow">الإصدار الأول — 0.1.0</span>
+      <h1>حمّل NODVEX<br>وابدأ مساحتك.</h1>
+      <p>حزمة Linux تحتوي عميل Qt 6، الخادم، إدارة QEMU، التوثيق، والاختبارات. الإصدار مناسب للتجربة والاستضافة الذاتية.</p>
+    </section>
+
+    <section class="download-layout" id="release">
+      <article class="release-card reveal">
+        <div class="release-badge">الإصدار المستقر</div>
+        <div class="release-title"><div class="os-icon">🐧</div><div><h2>NODVEX for Linux</h2><p>الإصدار 0.1.0 • Linux x86_64</p></div></div>
+        <ul class="check-list">
+          <li>عميل Qt 6 لسطح المكتب</li><li>خادم FastAPI وإدارة الأجهزة</li><li>أدوات QEMU/KVM والتخزين</li><li>اختبارات التكامل والتوثيق</li>
+        </ul>
+        <a class="button button-primary download-main" href="https://github.com/NODVEX/NODVEX/releases/latest/download/nodvex-0.1.0-linux.tar.gz">تنزيل الحزمة <span>↓</span></a>
+        <a class="checksum-link" href="https://github.com/NODVEX/NODVEX/releases/latest/download/nodvex-0.1.0-linux.tar.gz.sha256">تنزيل ملف التحقق SHA-256</a>
+        <small>الحزمة مضغوطة بصيغة .tar.gz. يتطلب Linux وPython 3.11+ وQt 6 وQEMU/KVM.</small>
+      </article>
+
+      <aside class="release-details reveal">
+        <h3>ماذا داخل الحزمة؟</h3>
+        <div class="detail-row"><span>عميل سطح المكتب</span><b>nodvex-desktop</b></div>
+        <div class="detail-row"><span>الخادم</span><b>backend/</b></div>
+        <div class="detail-row"><span>إدارة QEMU</span><b>virtualization/qemu/</b></div>
+        <div class="detail-row"><span>التشغيل</span><b>deployment/</b></div>
+        <div class="detail-row"><span>الاختبارات</span><b>tests/</b></div>
+        <div class="detail-row"><span>الترخيص</span><b>AGPL-3.0</b></div>
+        <h3>متطلبات النظام</h3>
+        <p>توزيعة Linux حديثة، Python 3.11 أو أحدث، Qt 6 runtime، وQEMU/KVM لتشغيل الأجهزة الافتراضية. PostgreSQL اختياري للإنتاج.</p>
+      </aside>
+    </section>
+
+    <section class="section install-section">
+      <div class="section-heading"><span class="eyebrow">التثبيت السريع</span><h2>ثلاث خطوات<br>للتشغيل المحلي.</h2></div>
+      <div class="code-grid">
+        <article><span>01</span><h3>فك الضغط</h3><pre><code>tar -xzf nodvex-0.1.0-linux.tar.gz
+cd nodvex</code></pre></article>
+        <article><span>02</span><h3>جهّز البيئة</h3><pre><code>./scripts/setup.sh
+source .venv/bin/activate</code></pre></article>
+        <article><span>03</span><h3>شغّل الخادم</h3><pre><code>uvicorn backend.app.main:app \
+  --host 127.0.0.1 --port 8000</code></pre></article>
+      </div>
+      <div class="notice"><b>مهم:</b> لا تعرض QEMU أو VNC مباشرة للإنترنت. استخدم TLS، جدارًا ناريًا، وSSH tunnel أو reverse proxy موثوق.</div>
+    </section>
+
+    <section class="section source-section">
+      <div class="section-heading"><span class="eyebrow">المصدر المفتوح</span><h2>تفضّل بناء المشروع من المصدر؟</h2></div>
+      <div class="source-actions">
+        <a class="button button-ghost" href="https://github.com/NODVEX/NODVEX/archive/refs/tags/v0.1.0.tar.gz">تنزيل المصدر</a>
+        <a class="button button-ghost" href="https://github.com/NODVEX/NODVEX">عرض المستودع</a>
+        <a class="button button-ghost" href="./docs.html">قراءة التوثيق</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-bottom"><span>© 2026 NODVEX.</span><a href="./">العودة للرئيسية</a></div></footer>
+</body>
+</html>

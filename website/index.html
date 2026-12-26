@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NODVEX منصة مفتوحة المصدر لبيئات Linux الافتراضية المشتركة، إدارة الفرق، التخزين، التعاون، وQEMU/KVM.">
+  <meta name="theme-color" content="#090b18">
+  <title>NODVEX — بيئة عمل افتراضية مشتركة لكل فريق</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="NODVEX الرئيسية">
+      <span class="brand-mark">N</span>
+      <span>NODVEX</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a class="active" href="./">الرئيسية</a>
+      <a href="./download.html">التنزيل</a>
+      <a href="./docs.html">التوثيق</a>
+      <a href="./about.html">عن المشروع</a>
+      <a href="https://github.com/NODVEX/NODVEX" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+    <a class="button button-small button-ghost" href="./download.html">حمّل التطبيق</a>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">منصة حوسبة افتراضية تعاونية مفتوحة المصدر</span>
+          <h1>بيئة واحدة.<br><span>كل العقول.</span><br>قوة مشتركة.</h1>
+          <p class="hero-lead">أنشئ جهاز Ubuntu افتراضيًا مستقلًا لفريقك، وشغّل أدواتك وملفاتك وبرامجك في مكان واحد، ثم اتصل به من تطبيق سطح المكتب الخاص بـNODVEX.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="./download.html">تنزيل NODVEX <span>←</span></a>
+            <a class="button button-ghost" href="./docs.html">استكشف التوثيق</a>
+          </div>
+          <div class="hero-proof">
+            <span><b>Qt 6</b> عميل سطح مكتب</span>
+            <span><b>QEMU/KVM</b> أجهزة حقيقية</span>
+            <span><b>FastAPI</b> خادم مفتوح</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="محاكاة واجهة NODVEX">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="app-window">
+            <div class="window-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="window-title">NODVEX Workspace</span>
+            </div>
+            <div class="window-body">
+              <aside>
+                <div class="mini-brand">N</div>
+                <span class="side-item active"></span>
+                <span class="side-item"></span>
+                <span class="side-item"></span>
+                <span class="side-item"></span>
+              </aside>
+              <div class="workspace-panel">
+                <div class="panel-top">
+                  <div>
+                    <small>مساحة العمل</small>
+                    <strong>Pixel Studio</strong>
+                  </div>
+                  <span class="live-pill"><i></i> متصل</span>
+                </div>
+                <div class="vm-card">
+                  <div class="vm-header">
+                    <div class="ubuntu-icon">◉</div>
+                    <div><strong>Ubuntu Design Lab</strong><small>Ubuntu 24.04 • 2 vCPU • 2 GB</small></div>
+                    <span class="status-running">يعمل</span>
+                  </div>
+                  <div class="screen">
+                    <div class="desktop-bar"><span></span><span></span><span></span></div>
+                    <div class="desktop-grid">
+                      <div class="desktop-icon">▦</div>
+                      <div class="desktop-icon">⌘</div>
+                      <div class="desktop-icon">◫</div>
+                      <div class="desktop-icon">◇</div>
+                    </div>
+                    <div class="cursor cursor-one">إبراهيم</div>
+                    <div class="cursor cursor-two">سارة</div>
+                  </div>
+                  <div class="vm-footer">
+                    <span>VNC مشفر</span><span>التخزين: 18 GB</span><button>فتح الجهاز</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="تقنيات المشروع">
+      <span>بُني باستخدام</span>
+      <b>FastAPI</b><b>Qt 6</b><b>PostgreSQL</b><b>QEMU / KVM</b><b>WebSocket</b><b>Ubuntu</b>
+    </section>
+
+    <section class="section section-dark">
+      <div class="section-heading reveal">
+        <span class="eyebrow">لماذا NODVEX؟</span>
+        <h2>جهاز افتراضي واحد.<br>فريق يعمل معًا.</h2>
+        <p>لا مزيد من نسخ المشاريع المتعارضة أو إعدادات الأجهزة المختلفة. كل فريق يحصل على بيئة Linux مستقلة ودائمة، وكل عضو يصل إليها بالطريقة التي تناسبه.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <span class="feature-number">01</span>
+          <div class="feature-icon">⌘</div>
+          <h3>بيئات Linux حقيقية</h3>
+          <p>تشغيل Ubuntu فعليًا عبر QEMU/KVM، مع موارد مخصصة وقرص تخزين دائم يحتفظ بالبرامج والملفات.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-number">02</span>
+          <div class="feature-icon">◎</div>
+          <h3>فريق واحد، جهاز واحد</h3>
+          <p>يدخل أعضاء الفريق إلى البيئة المشتركة من أجهزة مختلفة، ويستخدمون الأدوات والملفات نفسها دون إعادة إعداد كل جهاز.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-number">03</span>
+          <div class="feature-icon">↗</div>
+          <h3>تعاون لحظي</h3>
+          <p>حضور الأعضاء، الدردشة، مؤشرات الماوس، وبث الأحداث عبر WebSocket داخل مساحة العمل المشتركة.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-number">04</span>
+          <div class="feature-icon">◇</div>
+          <h3>تخزين مشترك وآمن</h3>
+          <p>رفع وتنزيل الملفات، نسخ إصدارات تلقائية، تحقق من المسارات، وصلاحيات مرتبطة بالفرق والأدوار.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-number">05</span>
+          <div class="feature-icon">▦</div>
+          <h3>عميل سطح مكتب Qt</h3>
+          <p>واجهة أصلية متعددة المنصات مبنية بـQt 6، لتسجيل الدخول وإدارة الفرق والأجهزة وفتح جلسة VNC.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="feature-number">06</span>
+          <div class="feature-icon">∿</div>
+          <h3>مفتوح وقابل للاستضافة الذاتية</h3>
+          <p>لا اشتراكات إلزامية. شغّل الخادم محليًا، على جهاز فريقك، أو على خادم Linux خاص بك.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section workflow-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">كيف يعمل؟</span>
+        <h2>من الفريق إلى سطح المكتب<br>في أربع خطوات.</h2>
+      </div>
+      <div class="workflow">
+        <article class="workflow-step reveal"><span>1</span><h3>أنشئ فريقًا</h3><p>سجّل حسابًا وأنشئ مساحة فريق، وحدد الأعضاء والأدوار.</p></article>
+        <article class="workflow-step reveal"><span>2</span><h3>أنشئ Ubuntu VM</h3><p>اختر موارد المعالج والذاكرة والتخزين، ثم أنشئ الجهاز.</p></article>
+        <article class="workflow-step reveal"><span>3</span><h3>ابدأ الجهاز</h3><p>يدير الخادم عملية QEMU ويعرض منفذ VNC المحلي الآمن.</p></article>
+        <article class="workflow-step reveal"><span>4</span><h3>افتح Workspace</h3><p>اتصل عبر عميل Qt أو VNC، وابدأ استخدام الأدوات والملفات المشتركة.</p></article>
+      </div>
+    </section>
+
+    <section class="section architecture-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">معمارية واضحة</span>
+        <h2>طبقة إدارة خفيفة.<br>قوة افتراضية حقيقية.</h2>
+        <p>NODVEX لا يعيد بناء محرك افتراضية؛ بل يبني طبقة إدارة وأمان وتعاون فوق QEMU/KVM.</p>
+      </div>
+      <div class="architecture reveal">
+        <div class="arch-layer"><span>عميل سطح المكتب</span><b>Qt 6 / C++</b></div>
+        <div class="arch-arrow">↓ REST + WebSocket</div>
+        <div class="arch-layer"><span>خادم الإدارة</span><b>Python / FastAPI</b></div>
+        <div class="arch-grid">
+          <div><span>البيانات</span><b>PostgreSQL</b></div>
+          <div><span>الأجهزة</span><b>QEMU / KVM</b></div>
+          <div><span>الملفات</span><b>Linux Volumes</b></div>
+          <div><span>العرض</span><b>VNC / SPICE</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="stat reveal"><strong>0</strong><span>اشتراكات إلزامية</span></div>
+      <div class="stat reveal"><strong>100%</strong><span>كود مفتوح المصدر</span></div>
+      <div class="stat reveal"><strong>1</strong><span>بيئة لكل فريق</span></div>
+      <div class="stat reveal"><strong>∞</strong><span>إمكانات الأدوات</span></div>
+    </section>
+
+    <section class="cta-section">
+      <div class="cta-orb"></div>
+      <div class="reveal">
+        <span class="eyebrow">ابدأ الآن</span>
+        <h2>حوّل جهازك إلى<br>مساحة عمل فريقك.</h2>
+        <p>حمّل عميل سطح المكتب، شغّل الخادم، وأنشئ أول Ubuntu workspace خلال دقائق.</p>
+        <a class="button button-primary" href="./download.html">تنزيل الإصدار 0.1.0 <span>←</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div><a class="brand" href="./"><span class="brand-mark">N</span><span>NODVEX</span></a><p>منصة حوسبة افتراضية تعاونية مفتوحة المصدر.</p></div>
+      <div><b>المشروع</b><a href="./about.html">عن NODVEX</a><a href="./docs.html">التوثيق</a><a href="./download.html">التنزيل</a></div>
+      <div><b>المطورون</b><a href="https://github.com/NODVEX/NODVEX" target="_blank" rel="noreferrer">GitHub</a><a href="./docs.html#api">واجهات API</a><a href="./docs.html#security">الأمان</a></div>
+      <div><b>الترخيص</b><a href="./about.html#license">AGPL-3.0</a><a href="./about.html#contribute">المساهمة</a><a href="./about.html#contact">التواصل</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 NODVEX. جميع الحقوق محفوظة للمساهمين.</span><span>بُني للمشاركة، لا للعزل.</span></div>
+  </footer>
+</body>
+</html>

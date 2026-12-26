@@ -11,7 +11,7 @@ mkdir -p "$DIST_DIR" "$STAGING/nodvex"
 cmake -S client/desktop -B build/desktop
 cmake --build build/desktop --parallel
 
-cp -R backend client deployment docs scripts tests \
+cp -R backend client deployment docs scripts tests website \
   .env.example CHANGELOG.md CONTRIBUTING.md LICENSE README.md SECURITY.md pyproject.toml \
   "$STAGING/nodvex/"
 mkdir -p "$STAGING/nodvex/virtualization/images"

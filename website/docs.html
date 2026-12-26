@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="توثيق NODVEX للتثبيت، API، الأمان، PostgreSQL، QEMU/KVM، Qt 6، والاختبارات.">
+  <title>توثيق NODVEX — التثبيت والمعمارية وAPI</title>
+  <link rel="stylesheet" href="./assets/styles.css"><script src="./assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark">N</span><span>NODVEX</span></a>
+    <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav"><a href="./">الرئيسية</a><a href="./download.html">التنزيل</a><a class="active" href="./docs.html">التوثيق</a><a href="./about.html">عن المشروع</a><a href="https://github.com/NODVEX/NODVEX" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+    <a class="button button-small button-ghost" href="./download.html">حمّل التطبيق</a>
+  </header>
+  <main id="main">
+    <section class="page-hero compact"><span class="eyebrow">مرجع المطورين والمستخدمين</span><h1>توثيق NODVEX</h1><p>ابدأ بالتشغيل المحلي، افهم المعمارية، واستخدم واجهات API بأمان.</p></section>
+    <section class="docs-layout">
+      <aside class="docs-nav">
+        <b>المحتويات</b><a href="#quickstart">بدء سريع</a><a href="#architecture">المعمارية</a><a href="#api">واجهات API</a><a href="#qemu">QEMU/KVM</a><a href="#storage">التخزين</a><a href="#security">الأمان</a><a href="#testing">الاختبارات</a><a href="#deploy">النشر</a>
+      </aside>
+      <div class="docs-content">
+        <article id="quickstart">
+          <span class="eyebrow">ابدأ هنا</span><h2>تشغيل NODVEX محليًا</h2>
+          <p>الطريقة الأسرع هي استخدام SQLite للتطوير. يجب تشغيل الخادم من جذر المستودع حتى تُقرأ إعدادات الملفات بشكل صحيح.</p>
+          <pre><code>./scripts/setup.sh
+NODVEX_DATABASE_URL=sqlite:///./nodvex.db \
+  .venv/bin/uvicorn backend.app.main:app \
+  --host 127.0.0.1 --port 8000</code></pre>
+          <p>افتح <code>http://127.0.0.1:8000/docs</code> للوصول إلى Swagger UI، أو <code>/health</code> لفحص حالة الخادم.</p>
+        </article>
+        <article id="architecture">
+          <h2>المعمارية</h2>
+          <p>يتكون المشروع من عميل Qt، خادم FastAPI، قاعدة بيانات، مدير QEMU، تخزين Linux، وقناة WebSocket. لا يتصل عميل سطح المكتب مباشرةً بعملية QEMU.</p>
+          <div class="architecture doc-architecture">
+            <div class="arch-layer"><span>عميل</span><b>Qt 6 / C++</b></div><div class="arch-arrow">↓ REST / WebSocket</div>
+            <div class="arch-layer"><span>خادم</span><b>FastAPI / Python</b></div>
+            <div class="arch-grid"><div><span>بيانات</span><b>PostgreSQL</b></div><div><span>أجهزة</span><b>QEMU/KVM</b></div><div><span>ملفات</span><b>Linux Volume</b></div><div><span>عرض</span><b>VNC</b></div></div>
+          </div>
+        </article>
+        <article id="api">
+          <h2>واجهات API الأساسية</h2>
+          <div class="api-table">
+            <div><span>POST</span><code>/auth/register</code><b>تسجيل مستخدم</b></div>
+            <div><span>POST</span><code>/auth/login</code><b>الحصول على JWT</b></div>
+            <div><span>GET</span><code>/auth/me</code><b>بيانات المستخدم الحالي</b></div>
+            <div><span>POST</span><code>/teams</code><b>إنشاء فريق</b></div>
+            <div><span>GET</span><code>/teams/{id}/members</code><b>أعضاء الفريق</b></div>
+            <div><span>POST</span><code>/teams/{id}/workspaces</code><b>إنشاء جهاز</b></div>
+            <div><span>POST</span><code>/teams/{id}/workspaces/{vm}/start</code><b>تشغيل VM</b></div>
+            <div><span>POST</span><code>/teams/{id}/workspaces/{vm}/stop</code><b>إيقاف VM</b></div>
+          </div>
+          <p>ترسل الطلبات المحمية رأس <code>Authorization: Bearer &lt;token&gt;</code>. تُرفض الطلبات من غير أعضاء الفريق أو من أدوار لا تملك الصلاحية.</p>
+        </article>
+        <article id="qemu">
+          <h2>QEMU/KVM وUbuntu</h2>
+          <p>يستخدم مدير QEMU قرصًا باسم workspace ID داخل <code>virtualization/disks</code>. عند عدم وجود قالب، ينشئ قرصًا فارغًا. عند وجود قالب، يُنسخ منه.</p>
+          <pre><code>./scripts/create-ubuntu-image.sh
+python3 virtualization/qemu/nodvex_vm.py create workspace-id
+python3 virtualization/qemu/nodvex_vm.py start workspace-id
+python3 virtualization/qemu/nodvex_vm.py stop workspace-id</code></pre>
+          <p>يُربط VNC تلقائيًا بمنفذ محلي بين 5900 و5999. لا يُكشف مباشرةً للإنترنت.</p>
+        </article>
+        <article id="storage">
+          <h2>التخزين المشترك</h2>
+          <p>يُحفظ التخزين تحت <code>storage/{team_id}</code>. تُحل المسارات وتُمنع صعود المجلدات خارج جذر الفريق. عند استبدال ملف، يُحفظ إصدار سابق في <code>.versions</code>.</p>
+          <pre><code>curl -H "Authorization: Bearer $TOKEN" \
+  -F "file=@project.zip" \
+  http://127.0.0.1:8000/teams/$TEAM/storage/projects/project.zip</code></pre>
+        </article>
+        <article id="security">
+          <h2>الأمان</h2>
+          <ul class="check-list"><li>لا تستخدم كلمة سر JWT الافتراضية في الإنتاج.</li><li>شغّل الخادم كمستخدم غير root.</li><li>استخدم TLS وreverse proxy موثوقًا.</li><li>قيد الوصول إلى <code>/dev/kvm</code> والقرص والمنافذ.</li><li>لا تعرض QEMU monitor أو VNC للإنترنت.</li><li>طبّق quotas للمعالج والذاكرة والتخزين.</li><li>أنشئ نسخًا احتياطية قابلة للاستعادة واختبرها دوريًا.</li></ul>
+        </article>
+        <article id="testing">
+          <h2>الاختبارات</h2>
+          <pre><code>python3 -m pytest -q
+NODVEX_INTEGRATION_URL=http://127.0.0.1:8000 \
+  python3 -m pytest -q tests/test_integration.py
+NODVEX_RUN_QEMU=1 \
+  python3 -m pytest -q tests/test_integration.py</code></pre>
+          <p>اختبارات التكامل تستخدم خادمًا حيًا عبر curl وتختبر REST وWebSocket. اختبار QEMU اختياري ويُشغّل فقط عند تفعيل المتغير.</p>
+        </article>
+        <article id="deploy">
+          <h2>النشر والإنتاج</h2>
+          <p>للاستضافة المحلية استخدم SQLite. للإنتاج استخدم PostgreSQL، TLS، reverse proxy، إدارة أسرار، مراقبة، نسخ احتياطي، وQEMU على مضيف Linux مع دعم KVM.</p>
+          <pre><code>docker compose -f deployment/docker/docker-compose.yml up --build</code></pre>
+          <p>تغيير كلمة سر PostgreSQL وJWT قبل تشغيل النظام على شبكة عامة. راجع <code>.env.example</code> و<code>SECURITY.md</code>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-bottom"><span>© 2026 NODVEX.</span><a href="./">العودة للرئيسية</a></div></footer>
+</body>
+</html>

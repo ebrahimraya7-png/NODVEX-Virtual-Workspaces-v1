@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="عن مشروع NODVEX، رؤيته، ترخيصه، خارطة الطريق، وطريقة المساهمة.">
+  <title>عن NODVEX — الرؤية والمصدر المفتوح</title>
+  <link rel="stylesheet" href="./assets/styles.css"><script src="./assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark">N</span><span>NODVEX</span></a>
+    <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav"><a href="./">الرئيسية</a><a href="./download.html">التنزيل</a><a href="./docs.html">التوثيق</a><a class="active" href="./about.html">عن المشروع</a><a href="https://github.com/NODVEX/NODVEX" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+    <a class="button button-small button-ghost" href="./download.html">حمّل التطبيق</a>
+  </header>
+  <main id="main">
+    <section class="page-hero"><span class="eyebrow">مفتوح المصدر، قابل للاستضافة الذاتية</span><h1>نحن لا نبني نظام تشغيلًا جديدًا.<br><span>ننبني طريقة عمل مشتركة.</span></h1><p>NODVEX منصة لإدارة أجهزة Linux الافتراضية وتقديمها لفِرق العمل عبر تطبيق سطح مكتب موحد.</p></section>
+    <section class="section about-grid">
+      <article><span class="eyebrow">الرؤية</span><h2>بيئة واحدة لكل عقل.</h2><p>الفكرة أن يمتلك كل فريق جهازًا افتراضيًا مستقلًا، ويستطيع أعضاؤه الوصول إلى البرامج والملفات المشتركة من أجهزة مختلفة. يُحافظ الجهاز على الحالة والبرامج والبيانات بعد إغلاق التطبيق.</p></article>
+      <article><span class="eyebrow">الفلسفة</span><h2>الاستفادة بدل إعادة الاختراع.</h2><p>نستخدم QEMU/KVM للأجهزة الحقيقية، وQt لعميل سطح المكتب، وFastAPI للخادم، وPostgreSQL للبيانات، وLinux للتخزين. نركز على الإدارة والأمان والتعاون فوق التقنيات المثبتة.</p></article>
+    </section>
+    <section class="section roadmap-section">
+      <div class="section-heading"><span class="eyebrow">خارطة الطريق</span><h2>من أساس المشروع<br>إلى منصة عامة.</h2></div>
+      <div class="roadmap">
+        <article class="done"><span>✓</span><b>Foundation</b><p>المستودع، المعمارية، التوثيق، بيئة التطوير.</p></article>
+        <article class="done"><span>✓</span><b>Virtualization</b><p>QEMU/KVM، الأقراص الدائمة، بدء وإيقاف VM.</p></article>
+        <article class="done"><span>✓</span><b>Server & Desktop</b><p>FastAPI، PostgreSQL، JWT، عميل Qt.</p></article>
+        <article><span>→</span><b>Collaboration</b><p>جلسات مشتركة، حضور، دردشة، مؤشرات MOUSE.</p></article>
+        <article><span>→</span><b>Developer Tools</b><p>Godot، الحزم، Git، إعدادات بيئة التطوير.</p></article>
+        <article><span>→</span><b>Release</b><p>الأمان، الضغط، الحزم، التوزيع العام.</p></article>
+      </div>
+    </section>
+    <section class="section license-section" id="license">
+      <div><span class="eyebrow">الترخيص</span><h2>AGPL-3.0 أو أحدث.</h2><p>النسخة الأولى للخادم والمكونات الأساسية مرخصة بموجب GNU Affero General Public License v3.0 أو أحدث، لحماية حرية التعديل والتشغيل عبر الشبكة.</p></div>
+      <div class="license-box"><b>قواعد المشاركة</b><ul><li>لا تضف أسرارًا أو مفاتيحًا.</li><li>لا تضف صور VM أو قواعد بيانات.</li><li>أضف اختبارًا لكل سلوك جديد.</li><li>اشرح تغييرات الأمان والمعمارية.</li></ul></div>
+    </section>
+    <section class="section contribute-section" id="contribute">
+      <div class="section-heading"><span class="eyebrow">المساهمة</span><h2>شارك في بناء NODVEX.</h2></div>
+      <div class="source-actions"><a class="button button-primary" href="https://github.com/NODVEX/NODVEX">فتح GitHub</a><a class="button button-ghost" href="./docs.html">قراءة التوثيق</a><a class="button button-ghost" href="https://github.com/NODVEX/NODVEX/issues">فتح Issue</a></div>
+    </section>
+    <section class="section contact-section" id="contact"><h2>التواصل</h2><p>لإبلاغ مشكلة أمنية، لا تستخدم Issue عامًا. راجع <a href="https://github.com/NODVEX/NODVEX/blob/main/SECURITY.md">سياسة الأمان</a> قبل الإبلاغ.</p></section>
+  </main>
+  <footer class="site-footer"><div class="footer-bottom"><span>© 2026 NODVEX.</span><a href="./">العودة للرئيسية</a></div></footer>
+</body>
+</html>
