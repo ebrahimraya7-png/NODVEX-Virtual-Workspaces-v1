@@ -36,3 +36,18 @@ storage/
 .env
 .env.*
 !.env.example
+
+# Local environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+build/
+dist/
+storage/
+*.db
+*.sqlite3
+.env
+.env.*
+!.env.example
