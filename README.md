@@ -1,194 +1,275 @@
  <div align="center">
 
-# N O D V E X
+<a href="https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1">
+  <img src="https://github.com/ebrahimraya7-png.png" width="110" alt="NODVEX Creator Profile" />
+</a>
 
-### COLLABORATIVE VIRTUAL WORKSPACES
+# NODVEX
 
-**A unified platform for virtual workspaces, team collaboration, and isolated computing environments.**
+### VIRTUAL WORKSPACES · CONNECTED EXPERIENCES
 
-Built to bring workspace management and virtualization into one connected experience.
+**A new approach to managing virtual workspaces.**
 
-<br/>
-
-[![Version](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=for-the-badge)](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1/releases)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-22D3EE?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/status-in%20development-64748B?style=for-the-badge)](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1)
+A modular, open-source platform bringing desktop management, backend services, and virtualization together.
 
 <br/>
 
-[**Explore the Project**](#-overview) · [**Architecture**](#-architecture) · [**Technology**](#-technology-stack) · [**Installation**](#-getting-started) · [**Contributing**](#-contributing)
+[![Version](https://img.shields.io/badge/VERSION-0.1.0-8B5CF6?style=for-the-badge)](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1/releases)
+[![Development](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-22D3EE?style=for-the-badge)](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1)
+[![License](https://img.shields.io/badge/LICENSE-AGPL--3.0-7C3AED?style=for-the-badge)](LICENSE)
 
 <br/>
 
-**Created by [Ibrahim Raya](https://github.com/ebrahimraya7-png)**
+[ Explore Repository ](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1) · [ Releases ](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1/releases) · [ Report an Issue ](../../issues)
+
+<br/>
+
+**Created & Developed by [Ibrahim Raya](https://github.com/ebrahimraya7-png)**
 
 </div>
 
 ---
 
-## 01 — Overview
+<div align="center">
 
-**NODVEX** is an open-source collaborative virtual workspace platform designed to connect desktop workspace management, backend services, and virtualization infrastructure.
+### BUILDING THE NEXT GENERATION OF VIRTUAL WORKSPACES
 
-The project aims to make it possible for teams to organize workspaces, manage virtual environments, and interact through a unified desktop experience.
+</div>
 
-Rather than treating virtualization as an isolated technical operation, NODVEX approaches it as part of a broader workspace platform.
+## ◈ About NODVEX
 
-### The Core Idea
+**NODVEX** is an open-source virtual workspace platform designed to bring workspace management, desktop interaction, and virtualization infrastructure into one connected environment.
 
-- **One Platform:** A unified interface for managing workspaces and teams.
-- **Virtualization:** QEMU/KVM-based virtual machine infrastructure.
-- **Collaboration:** Shared workspace concepts and real-time communication events.
-- **Native Experience:** A desktop client developed with C++20 and Qt 6.
-- **Extensible Architecture:** Separate components designed to evolve independently.
+The project is built around a modular architecture that combines a native desktop client, a Python backend, and a virtualization layer.
 
-## 02 — Project Highlights
+Its goal is to make virtual environments easier to organize, manage, and interact with through a unified desktop experience.
 
-| Component | Description |
-|---|---|
-| Desktop Client | Native desktop application built with C++20 and Qt 6 |
-| Backend API | Python-based service powered by FastAPI |
-| Authentication | User registration and authentication workflows |
-| Teams | Team and membership management |
-| Workspaces | Workspace creation and management operations |
-| Virtualization | QEMU-based virtual machine lifecycle management |
-| Real-time Layer | WebSocket events for presence, chat, and cursor activity |
-| Storage | Database-backed application data and team storage |
+### The NODVEX Vision
 
-> NODVEX is an actively developed project. Its current implementation and release maturity should not be confused with the full long-term vision.
+- 🖥️ **Native Desktop Experience** — A dedicated desktop application built with C++20 and Qt 6.
+- ⚙️ **Backend Infrastructure** — API-driven services built with Python and FastAPI.
+- 🧩 **Virtualization Foundation** — Integration with QEMU/KVM technologies.
+- 👥 **Workspace Collaboration** — A foundation for managing teams and collaborative workspaces.
+- 🔌 **Modular Architecture** — Independent components designed to evolve and scale.
 
-## 03 — Technology Stack
+> NODVEX is actively under development. Features, interfaces, and integrations are continuously evolving.
 
-NODVEX combines native application development, backend engineering, databases, and virtualization.
+---
 
-### Desktop Engineering
+## ◈ Technology Stack
 
-[![C++](https://img.shields.io/badge/C++-20-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![Qt](https://img.shields.io/badge/Qt-6-41CD52?style=flat-square&logo=qt&logoColor=white)](https://www.qt.io/)
-[![CMake](https://img.shields.io/badge/CMake-Build_System-064F8C?style=flat-square&logo=cmake&logoColor=white)](https://cmake.org/)
+The project combines native desktop engineering, backend development, and virtualization technologies.
 
-### Backend Engineering
+### Desktop Development
 
-[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=flat-square)](https://www.sqlalchemy.org/)
-[![Uvicorn](https://img.shields.io/badge/Uvicorn-ASGI-4051B5?style=flat-square)](https://www.uvicorn.org/)
+<p>
+  <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C++-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20"/></a>
+  <a href="https://www.qt.io/"><img src="https://img.shields.io/badge/Qt-6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt 6"/></a>
+  <a href="https://cmake.org/"><img src="https://img.shields.io/badge/CMake-Build_System-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake"/></a>
+</p>
 
-### Data & Infrastructure
+### Backend Development
 
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![QEMU](https://img.shields.io/badge/QEMU-Virtualization-FF6600?style=flat-square)](https://www.qemu.org/)
-[![KVM](https://img.shields.io/badge/KVM-Hypervisor-6C3483?style=flat-square)](https://www.linux-kvm.org/)
-[![Docker](https://img.shields.io/badge/Docker-Deployment-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+<p>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/></a>
+</p>
 
-## 04 — Architecture
+### Virtualization & Infrastructure
 
-NODVEX is organized into independent layers that communicate through defined interfaces.
+<p>
+  <a href="https://www.qemu.org/"><img src="https://img.shields.io/badge/QEMU-Virtualization-FF6600?style=for-the-badge" alt="QEMU"/></a>
+  <a href="https://www.linux-kvm.org/"><img src="https://img.shields.io/badge/KVM-Virtualization-6C3483?style=for-the-badge" alt="KVM"/></a>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/></a>
+</p>
+
+---
+
+## ◈ System Architecture
+
+NODVEX is organized around three primary architectural layers.
 
 ```mermaid
 flowchart TB
-    USER["User / Team Member"]
+    USER(["User"])
 
-    subgraph CLIENT["Desktop Application"]
-        UI["Qt 6 Interface"]
+    subgraph DESKTOP["DESKTOP APPLICATION"]
+        UI["Qt 6 User Interface"]
         CORE["C++20 Application Core"]
-        API_CLIENT["API & WebSocket Client"]
+        CLIENT["API Communication"]
         UI --> CORE
-        CORE --> API_CLIENT
+        CORE --> CLIENT
     end
 
-    subgraph BACKEND["Backend Services"]
-        API["FastAPI REST API"]
-        AUTH["Authentication & Teams"]
-        WORKSPACE["Workspace Management"]
-        REALTIME["WebSocket Services"]
-        API --> AUTH
-        API --> WORKSPACE
-        API --> REALTIME
+    subgraph BACKEND["BACKEND SERVICES"]
+        API["FastAPI"]
+        SERVICES["Application Services"]
+        API --> SERVICES
     end
 
-    subgraph DATA["Data Layer"]
-        DB[("SQLite / PostgreSQL")]
-        STORAGE["Team Storage"]
-    end
-
-    subgraph VIRTUALIZATION["Virtualization Layer"]
-        MANAGER["QEMU Manager"]
+    subgraph INFRA["VIRTUALIZATION INFRASTRUCTURE"]
+        MANAGER["Virtualization Management"]
+        QEMU["QEMU / KVM"]
         VM["Virtual Machines"]
-        MANAGER --> VM
+        MANAGER --> QEMU
+        QEMU --> VM
     end
+
+    DATABASE[("Application Data")]
 
     USER --> UI
-    API_CLIENT <--> API
-    WORKSPACE --> MANAGER
-    AUTH --> DB
-    WORKSPACE --> DB
-    REALTIME --> DB
-    WORKSPACE --> STORAGE
+    CLIENT <-->|"HTTP / API"| API
+    SERVICES <--> DATABASE
+    SERVICES --> MANAGER
+
+    classDef desktop fill:#211A3D,stroke:#8B5CF6,color:#FFFFFF
+    classDef backend fill:#102C35,stroke:#22D3EE,color:#FFFFFF
+    classDef infra fill:#20243A,stroke:#64748B,color:#FFFFFF
+    classDef data fill:#252044,stroke:#A78BFA,color:#FFFFFF
+
+    class UI,CORE,CLIENT desktop
+    class API,SERVICES backend
+    class MANAGER,QEMU,VM infra
+    class DATABASE data
 ```
 
-### Architectural Principles
+### Architecture Principles
 
-- Separation of desktop, backend, and virtualization responsibilities.
-- API-based communication between application components.
-- Database abstraction for development and deployment environments.
-- Independent services with room for future expansion.
-- Clear boundaries between workspace operations and infrastructure management.
+| Principle | Description |
+|---|---|
+| Modularity | Independent components with defined responsibilities |
+| Separation | Desktop, backend, and virtualization layers |
+| Extensibility | Architecture designed for future integrations |
+| Maintainability | Organized source code and development structure |
+| Reliability | Continuous testing and iterative improvements |
 
-## 05 — Repository Structure
+---
+
+## ◈ Repository Structure
+
+The repository is organized to separate application code, infrastructure, documentation, and development resources.
 
 ```text
-NODVEX/
+NODVEX-Virtual-Workspaces-v1/
 │
 ├── backend/
-│   └── FastAPI application and services
+│   └── app/
+│       └── main.py
 │
 ├── client/
 │   └── desktop/
-│       └── C++20 / Qt 6 application
+│       ├── CMakeLists.txt
+│       └── src/
+│           ├── main.cpp
+│           ├── MainWindow.cpp
+│           └── MainWindow.h
 │
 ├── virtualization/
-│   └── QEMU virtualization infrastructure
+│   └── Virtualization infrastructure
 │
 ├── deployment/
-│   └── Deployment configuration
+│   └── Deployment resources
 │
 ├── docs/
-│   └── Architecture and technical documentation
+│   └── Project documentation
 │
 ├── scripts/
-│   └── Development and setup automation
+│   └── Development scripts
 │
 ├── tests/
 │   └── Automated tests
 │
 ├── website/
-│   └── Project website resources
+│   └── Website resources
 │
-├── .env.example
+├── LICENSE
 ├── CONTRIBUTING.md
 ├── SECURITY.md
-├── LICENSE
 └── README.md
 ```
 
-## 06 — Getting Started
+---
 
-NODVEX is under active development. The following information describes the current development foundation, not a promise of production-ready deployment.
+## ◈ Product Components
+
+### 🖥️ NODVEX Desktop
+
+The native desktop client is the main user-facing entry point to the platform.
+
+**Technology:** C++20 · Qt 6 · CMake
+
+Development direction:
+
+- Unified desktop interface.
+- Workspace navigation and management.
+- Team-oriented user experience.
+- Communication with backend services.
+- Virtualization management integration.
+
+### ⚙️ NODVEX Backend
+
+The backend provides the service foundation for the platform.
+
+**Technology:** Python · FastAPI
+
+Development direction:
+
+- API endpoints.
+- Application services.
+- Workspace-related operations.
+- Backend integration.
+- Extensible service architecture.
+
+### ◈ NODVEX Virtualization
+
+The virtualization layer provides the infrastructure foundation for virtual computing environments.
+
+**Technology:** QEMU · KVM
+
+Development direction:
+
+- Virtual machine integration.
+- Resource and lifecycle management.
+- Workspace-to-virtualization integration.
+- Infrastructure automation.
+
+---
+
+## ◈ Development Roadmap
+
+NODVEX is being developed incrementally.
+
+| Development Area | Status |
+|---|---|
+| Initial project architecture | Established |
+| Backend foundation | In development |
+| Desktop client foundation | Established |
+| Qt 6 integration | Established |
+| Virtualization foundation | In development |
+| Desktop interface refinement | Planned |
+| Expanded workspace workflows | Planned |
+| Integration and reliability testing | Planned |
+| Deployment improvements | Planned |
+| Stable public release | Planned |
+
+*The roadmap describes project direction and does not imply that every capability is currently available.*
+
+---
+
+## ◈ Getting Started
 
 ### Prerequisites
 
-| Requirement | Version / Technology |
+Prepare a development environment with the following technologies:
+
+| Tool | Purpose |
 |---|---|
-| Operating System | Linux development environment |
-| Python | 3.11 or later |
-| C++ | C++20 |
-| Qt | Qt 6 |
-| CMake | 3.16 or later |
-| Virtualization | QEMU / KVM |
-| Database | SQLite or PostgreSQL |
-| Git | Recent version |
+| Git | Source control |
+| Python | Backend development |
+| C++20 Compiler | Native application development |
+| Qt 6 | Desktop application framework |
+| CMake | Build configuration |
+| QEMU / KVM | Virtualization environment |
 
 ### Clone the Repository
 
@@ -198,105 +279,125 @@ git clone https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1.git
 cd NODVEX-Virtual-Workspaces-v1
 ```
 
-### Prepare the Development Environment
+### Explore the Project
 
 ```bash
-./scripts/setup.sh
-```
+ls -la
 
-### Run the Tests
-
-```bash
-.venv/bin/pytest
+ls -la backend/
+ls -la client/desktop/
+ls -la virtualization/
+ls -la docs/
 ```
 
 ### Build the Desktop Client
 
-The desktop client uses CMake and Qt 6. Follow the project build configuration and documentation for the current build procedure.
+The desktop client uses CMake and Qt 6.
 
-## 07 — Development Roadmap
+```bash
+cmake -S client/desktop -B build/desktop
 
-The following roadmap represents the project's development direction.
+cmake --build build/desktop --parallel 2
+```
 
-| Area | Direction |
-|---|---|
-| Desktop Experience | Modernize and refine the native interface |
-| Backend | Expand API functionality and reliability |
-| Virtualization | Improve VM lifecycle and resource management |
-| Collaboration | Expand real-time team capabilities |
-| Storage | Improve workspace and team storage workflows |
-| Security | Strengthen authentication and isolation |
-| Testing | Expand automated and integration coverage |
-| Distribution | Improve packaging and deployment |
-
-### Development Status
-
-- [x] Initial project architecture
-- [x] Backend foundation
-- [x] Native desktop client foundation
-- [x] Initial workspace and team functionality
-- [x] QEMU management foundation
-- [ ] Complete desktop user experience
-- [ ] Expanded automated integration coverage
-- [ ] Production deployment maturity
-
-## 08 — Security
-
-Security is an important part of the NODVEX architecture.
-
-If you discover a security vulnerability, please follow the instructions in [SECURITY.md](SECURITY.md).
-
-Please do not publish sensitive vulnerability details in public issues.
-
-## 09 — Contributing
-
-NODVEX is an open-source project, and constructive contributions are welcome.
-
-You can contribute through:
-
-- Bug reports and technical feedback.
-- Feature proposals.
-- Code improvements.
-- Documentation.
-- Testing and architecture discussions.
-
-Before submitting changes, please read the [Contribution Guidelines](CONTRIBUTING.md).
-
-## 10 — License
-
-NODVEX is licensed under the **GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)**.
-
-See the [LICENSE](LICENSE) file for details.
-
-## 11 — Project Links
-
-| Resource | Link |
-|---|---|
-| Source Code | [GitHub Repository](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1) |
-| Releases | [GitHub Releases](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1/releases) |
-| Issues | [Report an Issue](../../issues) |
-| Contributions | [Contributing Guidelines](CONTRIBUTING.md) |
-| Security | [Security Policy](SECURITY.md) |
-| License | [AGPL-3.0-or-later](LICENSE) |
-| Creator | [Ibrahim Raya](https://github.com/ebrahimraya7-png) |
+*Backend startup, environment configuration, and virtualization setup instructions will be documented alongside their verified development workflows.*
 
 ---
 
+## ◈ Open Source & Community
+
+NODVEX is developed in the open.
+
+We welcome developers, testers, designers, and technical contributors who are interested in virtual workspaces and desktop infrastructure.
+
+### Ways to Contribute
+
+- 🐛 Report bugs and unexpected behavior.
+- 💡 Suggest new capabilities.
+- 🧑‍💻 Improve source code.
+- 📚 Improve technical documentation.
+- 🧪 Help expand testing.
+- 🎨 Contribute to desktop experience and design.
+
+Before contributing, please review:
+
+- [Contribution Guidelines](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Open Issues](../../issues)
+
+---
+
+## ◈ Security
+
+Security is an important consideration in the development of NODVEX.
+
+If you discover a potential vulnerability, please follow the responsible disclosure instructions in:
+
+[SECURITY.md](SECURITY.md)
+
+Avoid publishing sensitive vulnerability details in public issues.
+
+---
+
+## ◈ License
+
+NODVEX is distributed under the:
+
+**GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later).**
+
+See the [LICENSE](LICENSE) file for the complete license terms.
+
+---
+
+## ◈ Project Information
+
+| Property | Information |
+|---|---|
+| Project Name | NODVEX |
+| Project Type | Virtual Workspace Platform |
+| Release | 0.1.0 |
+| Development Status | Active Development |
+| Desktop Language | C++20 |
+| Desktop Framework | Qt 6 |
+| Backend Language | Python |
+| Backend Framework | FastAPI |
+| Virtualization | QEMU / KVM |
+| License | AGPL-3.0-or-later |
+| Repository | GitHub |
+
+---
+
+## ◈ Connect With the Project
+
 <div align="center">
 
-## NODVEX
+<a href="https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1">
+  <img src="https://img.shields.io/badge/GitHub-NODVEX-181717?style=for-the-badge&logo=github&logoColor=white" alt="NODVEX GitHub"/>
+</a>
+<a href="https://github.com/ebrahimraya7-png">
+  <img src="https://img.shields.io/badge/Creator-Ibrahim_Raya-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Creator"/>
+</a>
+<a href="https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1/releases">
+  <img src="https://img.shields.io/badge/Releases-Explore-22D3EE?style=for-the-badge&logo=github&logoColor=white" alt="Releases"/>
+</a>
 
-### Collaborative Virtual Workspaces for Teams
+<br/><br/>
 
-**Designed to connect people, workspaces, and virtual infrastructure.**
+### NODVEX
+
+**Virtual Workspaces. Connected Experiences.**
 
 <br/>
 
-Created with dedication by **[Ibrahim Raya](https://github.com/ebrahimraya7-png)**
+Created and developed by
+
+### [Ibrahim Raya](https://github.com/ebrahimraya7-png)
 
 <br/>
 
-[GitHub Repository](https://github.com/ebrahimraya7-png/NODVEX-Virtual-Workspaces-v1)
+<sub>Building NODVEX with an open-source mindset.</sub>
+
+<br/><br/>
 
 <sub>© 2026 NODVEX Contributors. Licensed under AGPL-3.0-or-later.</sub>
 
