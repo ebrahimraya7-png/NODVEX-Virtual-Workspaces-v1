@@ -21,3 +21,18 @@ virtualization/images/*.iso
 virtualization/disks/*.qcow2
 virtualization/disks/*.pid
 node_modules/
+
+# Local environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+build/
+dist/
+storage/
+*.db
+*.sqlite3
+.env
+.env.*
+!.env.example
